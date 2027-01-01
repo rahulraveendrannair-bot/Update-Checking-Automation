@@ -1,0 +1,208 @@
+2027-01-01 09:13:43,661  INFO      Log file: logs/hash_manager_20270101_091343.log
+2027-01-01 09:13:43,662  INFO      ======================================================================
+2027-01-01 09:13:43,662  INFO      RPS Hash Manager  —  run started at 2027-01-01 09:13:43
+2027-01-01 09:13:43,662  INFO      Target file : RPS_Updates.xlsx
+2027-01-01 09:13:43,662  INFO      Workers     : 20
+2027-01-01 09:13:43,662  INFO      Dry-run     : False
+2027-01-01 09:13:43,662  INFO      ======================================================================
+2027-01-01 09:13:43,662  DEBUG     File-lock check passed.
+2027-01-01 09:13:43,662  INFO      Backup created: backups/RPS_Updates_backup_20270101_091343.xlsx
+2027-01-01 09:13:43,679  INFO      Loaded workbook — sheet 'Sheet1', 175 data rows.
+2027-01-01 09:13:43,679  INFO      Schema OK — columns: {'RPS List': 1, 'Old Hash Value': 2, 'New hash Value': 3}
+2027-01-01 09:13:43,679  INFO      Found 175 RPS list entries.
+2027-01-01 09:13:43,679  INFO      STEP 1: Shifting New Hash Value → Old Hash Value …
+2027-01-01 09:13:43,680  INFO      Shifted 3 'New Hash Value' entries → 'Old Hash Value'.
+2027-01-01 09:13:43,680  INFO      STEP 2: Running scrapers in parallel …
+2027-01-01 09:13:46,203  WARNING   No scraper found for 'INTERPOL_UN_Notices_Entities' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'INTERPOL_UN_Notices_Individuals' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'KG_FIU_SANCTIONS_ENTITIES' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'KG_FIU_SANCTIONS_INDIVIDUALS' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'PRM_AR_DHS_EP' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'PRM_FL_DMS_CVL' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'US_DDTC_POA' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'US_NCDST_IFD_LIST' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'US_RFJ_WT' — will record null hash.
+2027-01-01 09:13:46,204  WARNING   No scraper found for 'ZA_FIC_TFS' — will record null hash.
+2027-01-01 09:13:46,204  INFO      Running 165 scrapers with 20 workers …
+2027-01-01 09:13:56,724  WARNING     ✘  CT_DSS_AAL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,163  WARNING     ✘  AR_MOJ_RePET_E                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,164  WARNING     ✘  AR_NIS_CPL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,197  WARNING     ✘  CA_SPEC_MEAS_SUDAN                                  Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,209  WARNING     ✘  BD_POLICE_WANTED                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,244  WARNING     ✘  CT_DOL_DL                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,253  WARNING     ✘  CA_SPEC_MEAS_GUATEMALA                              Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,253  WARNING     ✘  DK_IS_PROHIBITED_ENTITIES                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,261  WARNING     ✘  CA_GC_NRO                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,263  WARNING     ✘  CH_UN_COTE_DIVOIRE_1572                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,275  WARNING     ✘  CA_SPEC_MEAS_SRILANKA                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,279  WARNING     ✘  CI_ADB_DEBARRED_ENTITIES                            Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,287  WARNING     ✘  CA_SPEC_MEAS_ESV                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,292  WARNING     ✘  CA_SPEC_MEAS_MOLDOVA                                Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,294  WARNING     ✘  AR_MOJ_RePET_P                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,295  WARNING     ✘  DK_IS_PROHIBITED_PERSONS                            Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,300  WARNING     ✘  CA_SPEC_MEAS_HAMAS_TA                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,305  WARNING     ✘  BN_BDCB_AL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,320  WARNING     ✘  DK_DIS_ENTRY_BAN                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:13:57,320  WARNING     ✘  DOC_BIS_RL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:06,915  WARNING     ✘  DOS_ADP                                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:07,680  WARNING     ✘  DOS_CRL                                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:07,816  WARNING     ✘  DOS_SDP                                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:07,956  WARNING     ✘  DOS_TEL                                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:07,959  WARNING     ✘  EE_FSA_IA                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,144  WARNING     ✘  EE_MFA_BELARUS                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,196  WARNING     ✘  EE_MFA_HR                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,219  WARNING     ✘  EU_EBRD_INELIGIBLE_ENTITIES                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,221  WARNING     ✘  FBI_SI                                              Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,231  WARNING     ✘  EU_ECB_SANCTIONS                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,244  WARNING     ✘  FBI_MWT                                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,247  WARNING     ✘  EU_EIB_LOE                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,261  WARNING     ✘  ES_BOS_SANCTIONS                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,263  WARNING     ✘  EU_EC_EDES                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,269  WARNING     ✘  ES_WA_CNMV                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,270  WARNING     ✘  EE_MFA_RUSSIA                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,272  WARNING     ✘  ES_NPC_TERRORISTS                                   Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,277  WARNING     ✘  EU_EUROPOL_MWF                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,305  WARNING     ✘  FBI_LAW_ENFORCEMENT                                 Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:08,309  WARNING     ✘  FBI_TOP_10                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:16,934  WARNING     ✘  GB_FCA_UCB                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:17,751  WARNING     ✘  GB_OFSI_TR_MP                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,307  WARNING     ✘  GE_MOJ_OTKHOZORIA_TATUNASHVILI_LIST                 Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,401  WARNING     ✘  GG_GFSC_DD                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,437  WARNING     ✘  HK_ICAC_WL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,606  WARNING     ✘  HU_MNB_MSW                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,841  WARNING     ✘  IL_MOJ_TERR_ORG                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,943  WARNING     ✘  IE_CBI_PN                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:18,966  WARNING     ✘  IL_MOF_WMD                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,007  WARNING     ✘  IL_IIPB_PIL                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,017  WARNING     ✘  JP_UN_CONGO                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,030  WARNING     ✘  IM_FSA_ENFORCEMENT                                  Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,039  WARNING     ✘  IN_UNLAWFUL_ASSOCIATION                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,042  WARNING     ✘  JP_UN_CAR_2134                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,048  WARNING     ✘  JP_METI                                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,059  WARNING     ✘  JP_UN_SANCTIONS_IRAN                                Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,060  WARNING     ✘  IM_FSA_DD                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,061  WARNING     ✘  IN_BANNED_ORG                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,066  WARNING     ✘  JP_UN_SANCTIONS_SOMALIA                             Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:19,079  WARNING     ✘  IN_SEBI_DEBARRED_ENTITIES                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:26,952  WARNING     ✘  JP_UN_SANCTIONS_SYRIA                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:27,770  WARNING     ✘  JP_UN_SANCTIONS                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:28,326  WARNING     ✘  JP_UN_SS_2206                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:28,419  WARNING     ✘  JP_UN_YE_2140                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:28,456  WARNING     ✘  KE_FRC_DTFS                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:28,625  WARNING     ✘  KR_MFA_SAKP                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,244  WARNING     ✘  LB_ISF_NTFL                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,425  WARNING     ✘  LV_FIU_SANCTIONED_SUBJECTS                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,484  WARNING     ✘  MC_BT_NAFL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,686  WARNING     ✘  MN_OSP_SDVR                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,710  WARNING     ✘  MT_MPF_WANTED                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,737  WARNING     ✘  NO_BLACK_LIST                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,740  WARNING     ✘  MY_BNM_WARNING_LETTERS                              Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,744  WARNING     ✘  MY_SCM_IA                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,751  WARNING     ✘  MY_SCM_WANTED                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,758  WARNING     ✘  MY_MHA_MOHA_LIST                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,760  WARNING     ✘  MY_BNM_WANTED                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,762  WARNING     ✘  NG_NIGSAC_ENTITIES                                  Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,772  WARNING     ✘  NG_EFCC_WANTED_PERSON                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:29,811  WARNING     ✘  NG_NIGSAC_INDIVIDUALS                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:30,050  INFO        ✔  PRM_CA_DIR_DC                                       hash=None
+2027-01-01 09:14:30,482  INFO        ✔  PRM_AK_DHSS_EPL                                     hash=None
+2027-01-01 09:14:30,861  INFO        ✔  OIG_MOST_WANTED                                     hash=823e5bf7c06a93896d671c03b3621b904bb1978ea2402de1c829bd0302d094ed
+2027-01-01 09:14:36,971  WARNING     ✘  NY_OGS_IDA                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:38,344  WARNING     ✘  OM_NCTC_LL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:38,439  WARNING     ✘  PA_TREAS_SCI                                        Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:38,475  WARNING     ✘  PE_MEF_DISQUALIFIED_SUPPLIERS                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:38,644  WARNING     ✘  PL_MOF_SRM                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:39,615  WARNING     ✘  PRM_AL_AMA_SP                                       HTTPSConnectionPool(host='medicaid.alabama.gov', port=443): Max retries exceeded
+2027-01-01 09:14:39,881  WARNING     ✘  PRM_CA_DHCS_SIPL                                    'NoneType' object has no attribute 'find'
+2027-01-01 09:14:40,273  WARNING     ✘  PRM_HI_DHS_PERL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,519  WARNING     ✘  PRM_LA_DH_AAL                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,683  WARNING     ✘  PRM_ID_DHW_MPEL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,771  WARNING     ✘  PRM_IN_FSSA_PT                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,774  WARNING     ✘  PRM_GA_DCH_EIE                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,792  WARNING     ✘  PRM_KS_DHE_TPL                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,807  WARNING     ✘  PRM_IA_DHS_MPSL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,812  WARNING     ✘  PRM_IL_DHFS_PSL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,821  WARNING     ✘  PRM_MA_MH_SEMP                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,825  WARNING     ✘  PRM_KY_CHFS_PT                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:40,832  WARNING     ✘  PRM_LA_DOA_DV                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:41,047  WARNING     ✘  PRM_MD_BPW_CB                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:44,031  WARNING     ✘  PRM_DC_DDS_PSL                                      Invalid URL '/sites/default/files/dc/sites/dds/documents/Provider%20Sanctions%20
+2027-01-01 09:14:46,990  WARNING     ✘  PRM_MD_MDH_MSPL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:48,363  WARNING     ✘  PRM_MI_DHHS_SPL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:48,457  WARNING     ✘  PRM_MO_DSS_PS                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:48,493  WARNING     ✘  PRM_MS_DM_SPL                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:48,663  WARNING     ✘  PRM_MT_DPHHS_TMP                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:48,728  INFO        ✔  PRM_WI_DOT_DSIC                                     hash=948bcd9d41f99cd763d4dd62db9c75a8bdd96ee001654073cdd5058a51681a13
+2027-01-01 09:14:49,635  WARNING     ✘  PRM_NC_DA_DV                                        Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:49,900  WARNING     ✘  PRM_NC_DHHS_EPL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:50,292  WARNING     ✘  PRM_ND_DHS_MPEL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:50,538  WARNING     ✘  PRM_NH_DHHS_MPESL                                   Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,015  WARNING     ✘  PRM_NV_OLC_DC                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,032  WARNING     ✘  PRM_NJ_MFD_PER                                      404 Client Error: Not found for url: https://www.nj.gov/comptroller/doc/nj_debar
+2027-01-01 09:14:51,198  WARNING     ✘  PRM_NV_DHHS_MSL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,277  WARNING     ✘  PRM_NY_DOL_DL                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,293  WARNING     ✘  PRM_OR_BOLI_IC                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,295  WARNING     ✘  PRM_OH_DM_MPESL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,296  WARNING     ✘  PRM_PA_DGS_DSL                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,310  WARNING     ✘  PRM_SC_SFAA_SD                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,313  WARNING     ✘  PRM_SC_DHHS_EPL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:51,314  WARNING     ✘  PRM_TN_OPI_TPL                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:55,386  WARNING     ✘  PRM_TX_HHS_EP                                       `Import xlrd` failed. Install xlrd >= 2.0.2 for xls Excel support Use pip, conda
+2027-01-01 09:14:57,009  WARNING     ✘  PRM_TX_TC_DVL                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:58,382  WARNING     ✘  PRM_WA_DOLI_DC                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:58,476  WARNING     ✘  PRM_WA_HCA_PTEL                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:58,683  WARNING     ✘  PRM_WV_DHHR_PSE                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:58,747  WARNING     ✘  PRM_WV_WVPD_DV                                      Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:59,654  WARNING     ✘  PRM_WY_DH_PEL                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:14:59,919  WARNING     ✘  QA_MOI_SANCTIONS_LIST                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:00,311  WARNING     ✘  SECO_SWISS_GUATEMALA                                Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:00,557  WARNING     ✘  SECO_SWISS_HAMAS                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,177  WARNING     ✘  SECO_SWISS_MOLDOVA                                  Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,290  WARNING     ✘  SG_ACRA_SUSPENSION                                  Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,435  WARNING     ✘  SG_MAS_RUSSIA                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,575  WARNING     ✘  SG_SGX_WATCH_LIST                                   Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,685  WARNING     ✘  TH_AMLO_SANCTIONS                                   Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,704  WARNING     ✘  TR_MTF_ARTICLE_3                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,716  WARNING     ✘  TREAS_FINCEN_ADVISORY                               Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,718  WARNING     ✘  TR_MTF_ARTICLE_5                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,719  WARNING     ✘  TR_MTF_ARTICLE_7                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,724  WARNING     ✘  TR_MTF_ARTICLE_6                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:01,963  INFO        ✔  US_NJL_IDA                                          hash=None
+2027-01-01 09:15:02,007  INFO        ✔  US_PDGS_IFP_LIST                                    hash=None
+2027-01-01 09:15:05,404  WARNING     ✘  TREAS_FINCEN_PMLC                                   Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:05,536  INFO        ✔  US_DOT_MOST_WANTED                                  hash=None
+2027-01-01 09:15:07,027  WARNING     ✘  TT_FIU_DPRK                                         Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:08,400  WARNING     ✘  TT_FIU_HAITI                                        Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:08,495  WARNING     ✘  TW_CBI_MW                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:08,702  WARNING     ✘  TW_FSC_EA                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:08,765  WARNING     ✘  UA_SSU_WANTED                                       Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:09,673  WARNING     ✘  US_AF_FUGITIVES                                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:09,938  WARNING     ✘  US_CBP_UEL                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:10,329  WARNING     ✘  US_DEA_MOST_WANTED                                  Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:10,575  WARNING     ✘  US_DHS_BFV                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,309  WARNING     ✘  US_EPA_FUGITIVES                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,457  WARNING     ✘  US_FD_OCI_MOST_WANTED_FUGITIVES                     Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,772  WARNING     ✘  US_FDA_CI                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,829  WARNING     ✘  US_FDA_WL                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,888  WARNING     ✘  US_OGT_SCI                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,894  WARNING     ✘  US_SEC_LR                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:11,896  WARNING     ✘  US_SS_MWF                                           Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:12,081  WARNING     ✘  ZA_FIC_SANCTIONS                                    Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:12,081  WARNING     ✘  ZA_FSCA_EA                                          Message: Unable to obtain driver for chrome; For documentation on this error, pl
+2027-01-01 09:15:12,083  WARNING   173 tasks returned null/blank hashes: ['AR_MOJ_RePET_E', 'AR_MOJ_RePET_P', 'AR_NIS_CPL', 'BD_POLICE_WANTED', 'BN_BDCB_AL', 'CA_GC_NRO', 'CA_SPEC_MEAS_ESV', 'CA_SPEC_MEAS_GUATEMALA', 'CA_SPEC_MEAS_HAMAS_TA', 'CA_SPEC_MEAS_MOLDOVA']…
+2027-01-01 09:15:12,083  INFO      STEP 3: Writing new hashes to Excel …
+2027-01-01 09:15:12,088  INFO      Write plan: total=175  updated=0  unchanged=2  null=173  changed=0
+2027-01-01 09:15:12,127  INFO      Audit Log sheet updated (row 233).
+2027-01-01 09:15:12,127  INFO      STEP 4: Saving workbook …
+2027-01-01 09:15:12,151  INFO      Workbook saved: RPS_Updates.xlsx
+2027-01-01 09:15:12,151  INFO      Change report: no changed rows — report not generated.
+2027-01-01 09:15:12,151  INFO      Change report: no changes detected — no report generated.
+2027-01-01 09:15:12,151  INFO      STEP 6: Change comparison summary
+2027-01-01 09:15:12,151  INFO        Total RPS records  : 175
+2027-01-01 09:15:12,151  INFO        Hashes updated     : 0
+2027-01-01 09:15:12,151  INFO        Hashes unchanged   : 2
+2027-01-01 09:15:12,151  INFO        Null/failed hashes : 173
+2027-01-01 09:15:12,151  INFO        Changed RPS lists  : 0
+2027-01-01 09:15:12,151  INFO      ======================================================================
+2027-01-01 09:15:12,151  INFO      Run complete.  0 updates, 0 changes detected.
+2027-01-01 09:15:12,151  INFO      ======================================================================
